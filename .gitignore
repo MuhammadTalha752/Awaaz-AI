@@ -1,0 +1,71 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# React Native build files
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/ios/Pods/
+
+# Generated audio files
+*.wav
+*.mp3
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Local vector database
+/data/qdrant/
+
+# Piper model binaries
+*.onnx
+
+# Audio evaluation recordings
+/evaluation/stt/audio/
+*.ogg
+*.wav
+*.mp3
+
+# Personal documents
+/sample_documents/Muhammad_Talha_CV.pdf
+
+# Android signing key
+/mobile/android/app/debug.keystore
+
+# Local configuration
+/mobile/ios/.xcode.env
+/mobile/.bundle/config
+
+# Local test transcripts
+/test_english.txt
+/test_salam.txt
+/test_urdu.txt
+/mobile/android/app/debug.keystore
